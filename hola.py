@@ -1,0 +1,1 @@
+print("Comienza mi formación en ingeniería de IA")
